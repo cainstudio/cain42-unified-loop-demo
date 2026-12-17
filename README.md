@@ -5,9 +5,10 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
 ```bash
 git clone https://github.com/cainstudio/cain42-unified-loop-demo && cd cain42-unified-loop-demo
-python3 demo.py       # watch one run (about 10 to 60 seconds; Python 3.10+, nothing to install)
+python3 demo.py 113   # watch one run (10 to 60 seconds; Python 3.10+, nothing to install)
 ./verify.sh           # recheck the 24-seed study
 ```
+Seed 113 is the final seed closest to the average over all systems, not the best one. Try `demo.py 101` to see the loop fail: nothing gets solved, so there is nothing to learn from.
 
 ## What we found
 | | Before: blind search | After: whole loop |
@@ -48,6 +49,7 @@ The plan said the whole beats its parts only if T2a **and** T2b pass. It does no
 
 ## Limits
 - **Made-up puzzles that share hidden habits on purpose.** Where puzzles shared nothing, the loop solved 6.0 points fewer than blind search.
+- **It can get stuck at the start.** On 3 of 24 seeds (101, 112 and 121) no list puzzle was ever solved, so the loop learned nothing and scored zero, like blind search.
 - **Not transfer between real-world domains**, and not recursive self-improvement: the way it learns never changes.
 - **Carried-over memory was not free.** Charging text for all the earlier list work raises its cost from 553 to 2,480 operations per puzzle, more than starting empty (1,477).
 - **More work also helps.** Blind search with three times the limit solved 62.9% of text puzzles.
