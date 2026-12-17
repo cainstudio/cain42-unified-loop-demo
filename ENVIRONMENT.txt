@@ -1,0 +1,4 @@
+Final run: 24 seeds, 222 seconds of processor time in total, one process, lowest priority.
+Python 3.14.4, standard library only. Linux 7.0.0-44-generic x86_64. 2 processors, no GPU.
+No language model was used in the experiment. Claude Opus 5.5 (claude-opus-5-5) wrote the code, plan and text.
+Plan commit: 64371993ba06039749cfb0ec1031346d40bffa12, 2026-12-17T02:58:22Z. First final seed started 02:58:28Z.

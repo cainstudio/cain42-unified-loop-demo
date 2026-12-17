@@ -1,0 +1,38 @@
+seeds 101-124 (24)
+
+| Tasks | System | Solved | First 20 tasks | Operations per task |
+|---|---|---:|---:|---:|
+| lists | FULL | 66.9% | 49.0% | 963 |
+| lists | LEARN | 66.2% | 48.3% | 1,033 |
+| lists | INVENT | 50.9% | 36.5% | 1,597 |
+| lists | FORGET | 48.8% | 49.0% | 1,667 |
+| lists | BLIND | 31.9% | 31.0% | 2,295 |
+| flat | BLIND | 32.8% | 31.7% | 2,314 |
+| flat | FULL | 26.8% | 31.2% | 2,414 |
+| text | TRANSFER+DOUBT | 80.3% | 80.6% | 542 |
+| text | TRANSFER | 79.9% | 80.2% | 553 |
+| text | BLIND3X | 62.9% | 63.1% | 5,151 |
+| text | FRESH | 53.9% | 45.2% | 1,477 |
+| text | UNRELATED+DOUBT | 42.5% | 34.4% | 1,775 |
+| text | SHUFFLED+DOUBT | 38.8% | 30.0% | 1,887 |
+| text | BLIND | 29.8% | 30.6% | 2,369 |
+| text | UNRELATED | 19.6% | 16.7% | 2,483 |
+| text | SHUFFLED | 15.6% | 14.4% | 2,578 |
+
+| Planned test | Difference in points [95% interval] | Seeds up / down | Corrected p | Verdict |
+|---|---|---|---|---|
+| T1 before and after: FULL beats BLIND (lists) | +35.0 [+27.0, +42.9] | 21 / 0 | 7e-05 | Supported |
+| T2a whole beats part: FULL beats LEARN (lists) | +0.7 [-3.3, +4.9] | 9 / 4 | 0.39 | Not supported |
+| T2b whole beats part: FULL beats INVENT (lists) | +16.0 [+8.4, +24.4] | 18 / 2 | 0.00057 | Supported |
+| T3 inheritance: FULL beats FORGET (lists) | +18.1 [+12.6, +24.0] | 21 / 0 | 7e-05 | Supported |
+| T4 transfer: TRANSFER beats FRESH (text) | +26.0 [+16.9, +36.8] | 20 / 0 | 7e-05 | Supported |
+| T5 rescue: UNRELATED+DOUBT beats UNRELATED (text) | +22.9 [+9.2, +37.1] | 17 / 5 | 0.0046 | Supported |
+| T6 price: TRANSFER+DOUBT loses under 5 points to TRANSFER (text) | +0.4 [-2.2, +3.4] | 1 / 1 | 7e-05 | Supported |
+
+Reported without a verdict (points):
+- nothing shared: FULL - BLIND: -6.0 [-8.0, -4.2], seeds 1 up / 21 down
+- wrong memory: UNRELATED - BLIND (text): -10.2 [-24.0, +3.4], seeds 7 up / 16 down
+- wrong memory, doubted: UNRELATED+DOUBT - FRESH (text): -11.4 [-24.0, +0.9], seeds 4 up / 11 down
+- scrambled memory: SHUFFLED - BLIND (text): -14.2 [-27.2, +0.1], seeds 5 up / 16 down
+- three times the work: FRESH - BLIND3X (text): -9.1 [-20.7, +2.1], seeds 10 up / 13 down
+- operations per text task: TRANSFER 553, FRESH 1,477; charging TRANSFER for all the list work behind its memory: 2,480
